@@ -1,0 +1,6 @@
+,auc,threshold,recall,precision,f1,normal_recall,missed,false_alarms
+size only,0.895,0.121,0.95,0.818,0.879,0.41,27,115
+simple CNN,0.987,0.206,0.95,0.975,0.963,0.933,27,13
+MobileNetV2,0.996,0.583,0.95,0.998,0.974,0.995,27,1
+DenseNet121,0.993,0.413,0.95,0.99,0.97,0.974,27,5
+tuned MobileNetV2,0.996,0.959,0.95,1.0,0.975,1.0,27,0

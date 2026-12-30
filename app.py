@@ -47,5 +47,6 @@ if file:
 
 with st.expander("How well does it work?"):
     st.write("On 624 test images it caught 384 of 390 pneumonia cases and wrongly flagged "
-             "35 of 234 healthy ones. This was the second model scored on that test set, "
+             "36 of 234 healthy ones. This was the second model scored on that test set, "
              "so treat the numbers as slightly optimistic.")
+

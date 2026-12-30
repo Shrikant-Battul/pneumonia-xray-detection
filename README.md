@@ -53,3 +53,4 @@ streamlit run app.py
 ```
 
 Training used a separate environment: Python 3.10 and TensorFlow 2.10 (GPU on native Windows).
+Live app: https://pneumonia-xray-detection-fekgjtpwezeqcbh2qwwpqf.streamlit.app/
